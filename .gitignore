@@ -1,0 +1,43 @@
+# JetBrains IDE
+.idea/
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Screenshots and assets
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup and temp
+backup_prompts/
+backup_hebrew_prompts/
+*.bak
+*.tmp
+
+# Misc
+*.swp
+*.swo
+
+# Node
+node_modules/
